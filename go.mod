@@ -1,6 +1,6 @@
 module github.com/appleboy/gorush
 
-go 1.24
+go 1.25.0
 
 require (
 	firebase.google.com/go/v4 v4.15.1
@@ -38,7 +38,7 @@ require (
 	go.uber.org/atomic v1.11.0
 	golang.org/x/crypto v0.41.0
 	golang.org/x/net v0.43.0
-	golang.org/x/sync v0.16.0
+	golang.org/x/sync v0.20.0
 	google.golang.org/grpc v1.68.0
 	google.golang.org/protobuf v1.36.9
 )
