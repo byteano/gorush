@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run Trivy vulnerability scanner (Docker Hub)
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: 'appleboy/gorush:latest'
           format: 'sarif'
@@ -28,7 +28,7 @@ jobs:
           sarif_file: 'trivy-dockerhub-results.sarif'
 
       - name: Run Trivy vulnerability scanner (Docker Hub Table format)
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: 'appleboy/gorush:latest'
           format: 'table'
@@ -46,7 +46,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run Trivy vulnerability scanner (GHCR)
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: 'ghcr.io/appleboy/gorush:latest'
           format: 'sarif'
@@ -59,7 +59,7 @@ jobs:
           sarif_file: 'trivy-ghcr-results.sarif'
 
       - name: Run Trivy vulnerability scanner (GHCR Table format)
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: 'ghcr.io/appleboy/gorush:latest'
           format: 'table'
