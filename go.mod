@@ -9,7 +9,7 @@ require (
 	github.com/appleboy/go-fcm v1.2.2
 	github.com/appleboy/go-hms-push v1.0.1
 	github.com/appleboy/gofight/v2 v2.2.0
-	github.com/appleboy/graceful v1.1.1
+	github.com/appleboy/graceful v1.3.0
 	github.com/asdine/storm/v3 v3.2.1
 	github.com/buger/jsonparser v1.1.1
 	github.com/dgraph-io/badger/v4 v4.2.0
